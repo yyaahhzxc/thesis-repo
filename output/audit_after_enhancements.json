@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T14:28:54",
+ "generated": "2026-11-27T21:26:04",
  "canonical": {
   "enactments": "27,248",
   "national": "25,432",
@@ -1993,7 +1993,7 @@
   },
   "chapters/methodology.tex": {
    "lines": 1493,
-   "words_prose": 30877,
+   "words_prose": 30881,
    "prose_linted": true,
    "counts": {
     "straight-quote": 96,
@@ -3670,7 +3670,7 @@
      "category": "triad-and-or",
      "severity": "warn",
      "note": "three-item triplet (and/or)",
-     "match": "nactment year, legislative era, official title, and jurisdictional tier (see Appendix  for compl"
+     "match": "nactment year, legislative era, official title, and jurisdictional tier (see [app:kg_visual_view"
     },
     {
      "line": 907,
@@ -4460,7 +4460,7 @@
   },
   "chapters/results_and_discussion.tex": {
    "lines": 1316,
-   "words_prose": 18485,
+   "words_prose": 18489,
    "prose_linted": true,
    "counts": {
     "declaude:triad": 55,
@@ -5530,7 +5530,7 @@
   },
   "chapters/conclusions.tex": {
    "lines": 97,
-   "words_prose": 5738,
+   "words_prose": 5741,
    "prose_linted": true,
    "counts": {
     "declaude:triad": 8,
@@ -5546,7 +5546,7 @@
      "line": 0,
      "category": "declaude:density",
      "severity": "info",
-     "note": "repeated phrases: 'republic act no' x21, 'act no section' x7, 'such as republic' x6 — check each is the deliberate repetition entry 27 protects and not a cadence",
+     "note": "repeated phrases: 'republic act no' x21, 'act no section' x7, 'tier full results' x6 — check each is the deliberate repetition entry 27 protects and not a cadence",
      "match": "phrase repetition"
     },
     {
