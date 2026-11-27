@@ -1,0 +1,1468 @@
+{
+  "summary": {
+    "ordinances_evaluated": 5,
+    "total_operative_sections": 74,
+    "local_corpus_provisions_searched": 13895,
+    "unique_local_enactment_ids": 1781,
+    "doc_level_recall_at_8": "5/5",
+    "doc_level_recall_at_50": "5/5",
+    "section_level_recall_at_8_pct": 75.68,
+    "section_level_recall_at_50_pct": 81.08,
+    "section_mrr_at_50": 0.6328,
+    "sections_flagged_contradiction_top8": 27,
+    "sections_flagged_entailment_top8": 47,
+    "total_elapsed_s": 441.33
+  },
+  "cases": [
+    {
+      "case_id": "HORIZ-01",
+      "amendatory_ordinance": "Ordinance No. 0699-24",
+      "enactment_id": "davao_ordinance_no_0699_24_amendment_uav",
+      "domain_label": "UAV / Drone Regulation",
+      "target_prior_ordinances": [
+        "0419-20"
+      ],
+      "operative_sections": 8,
+      "sections_hit_top8": 3,
+      "sections_hit_top50": 5,
+      "doc_hit_top8": true,
+      "doc_hit_top50": true,
+      "best_target_rank": 1,
+      "sections_flagged_contradiction_top8": 2,
+      "latency_s": 65.81,
+      "section_details": [
+        {
+          "section_number": "SECTION 2",
+          "section_title": "OBJECTIVE - This Ordinance aims to include additional provisions on the penalties under Ordinance No. 0419-20, Series of 2020, for proper implementation and enforcement of the Public Safety and Security Office (PSSO), as well as the members of the Safety and Security Cluster for apprehensions",
+          "hit_top8": false,
+          "hit_top50": true,
+          "best_target_rank": 27,
+          "target_nli": {
+            "rank": 27,
+            "enactment_id": "davao_ordinance_no_000419_20",
+            "citation": "Ordinance No. 000419-20 Sec. SECTION 3",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9938,
+            "p_neutral": 0.0059
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0370-23 Sec. Section 22",
+          "top1_p_contradiction": 0.0011
+        },
+        {
+          "section_number": "SECTION 3",
+          "section_title": "AMENDMENT - Section 9 (Penalty) of Ordinance No. 0419-20, Series of 2020, otherwise known as the \"Drone Regulation Ordinance of Davao City\" shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 2,
+          "target_nli": {
+            "rank": 2,
+            "enactment_id": "davao_ordinance_no_000419_20",
+            "citation": "Ordinance No. 000419-20 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.006,
+            "p_entailment": 0.9757,
+            "p_neutral": 0.0182
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0539-24 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0007
+        },
+        {
+          "section_number": "Section 9",
+          "section_title": "(Penalty)",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000419_20",
+            "citation": "Ordinance No. 000419-20 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0012,
+            "p_entailment": 0.9905,
+            "p_neutral": 0.0084
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000419-20 Sec. SECTION 9",
+          "top1_p_contradiction": 0.0012
+        },
+        {
+          "section_number": "SECTION 4",
+          "section_title": "ADDENDUM - Two (2) succeeding separate sections shall be included after the provision of Section 9 of Ordinance No. 0419-20, Series of 2020, otherwise known as the \"Drone Regulation Ordinance of Davao City,\" to be referred and stated as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_000419_20",
+            "citation": "Ordinance No. 000419-20 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0049,
+            "p_entailment": 0.9779,
+            "p_neutral": 0.0173
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0370-23 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "Section 9",
+          "section_title": "A: (Ordinance Violation Receipt/Citation Ticket)",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0778-21 Sec. SECTION 9",
+          "top1_p_contradiction": 0.0004
+        },
+        {
+          "section_number": "Section 9",
+          "section_title": "B: (Settlement and No Contest Provision)",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0778-21 Sec. SECTION 10",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "SECTION 5",
+          "section_title": "DRONE NEUTRALIZATION - The enforcement group and deputized agents of the Civil Aviation Authority of the Philippines (CAAP) included under the Technical Working Group (TWG) of this Ordinance, headed by PSSO, shall procure a drone neutralization device/system intended to physically disable and jam any forms of UAVs. They shall likewise create methods and/or protocols for neutralization including physical measures and electronic countermeasures",
+          "hit_top8": false,
+          "hit_top50": true,
+          "best_target_rank": 42,
+          "target_nli": {
+            "rank": 42,
+            "enactment_id": "davao_ordinance_no_000419_20",
+            "citation": "Ordinance No. 000419-20 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0007,
+            "p_entailment": 0.9931,
+            "p_neutral": 0.0063
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0371-23 Sec. Section 22",
+          "top1_p_contradiction": 0.0013
+        },
+        {
+          "section_number": "SECTION 6",
+          "section_title": "ENFORCEMENT PROCEDURE - The enforcement group and the deputized agents of CAAP as headed by PSSO shall create methods of enforcement procedures in apprehending violators of this Ordinance. The same method should be uniform and be followed accordingly by the concerned agencies",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 7,
+          "top1_citation": "Ordinance No. 0371-23 Sec. Section 455",
+          "top1_p_contradiction": 0.9752
+        }
+      ]
+    },
+    {
+      "case_id": "HORIZ-02",
+      "amendatory_ordinance": "Ordinance No. 0539-24",
+      "enactment_id": "davao_ordinance_no_0539_24_amending_maritime_coordinating_council",
+      "domain_label": "Maritime Coordinating Council",
+      "target_prior_ordinances": [
+        "0116-19",
+        "0362-17"
+      ],
+      "operative_sections": 6,
+      "sections_hit_top8": 6,
+      "sections_hit_top50": 6,
+      "doc_hit_top8": true,
+      "doc_hit_top50": true,
+      "best_target_rank": 1,
+      "sections_flagged_contradiction_top8": 2,
+      "latency_s": 12.45,
+      "section_details": [
+        {
+          "section_number": "SECTION 2",
+          "section_title": "OBJECTIVE - This Ordinance aims to include potential members to be added in the Maritime Coordinating Council and make any other amendments deemed necessary",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000116_19",
+            "citation": "Ordinance No. 000116-19 Sec. SECTION 2",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0002,
+            "p_entailment": 0.9961,
+            "p_neutral": 0.0037
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000116-19 Sec. SECTION 2",
+          "top1_p_contradiction": 0.0002
+        },
+        {
+          "section_number": "SECTION 3",
+          "section_title": "AMENDMENT - Section 4 (Composition of Maritime Council) of Ordinance No. 0362-17, Series of 2017, otherwise known as the \"Maritime Coordinating Council of Davao City\" shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000362_17",
+            "citation": "Ordinance No. 000362-17 Sec. SECTION 1",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0009,
+            "p_entailment": 0.9927,
+            "p_neutral": 0.0064
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000362-17 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "Section 4",
+          "section_title": "(Power and Functions)",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000362_17",
+            "citation": "Ordinance No. 000362-17 Sec. SECTION 4",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0381,
+            "p_entailment": 0.9157,
+            "p_neutral": 0.0461
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000362-17 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0381
+        },
+        {
+          "section_number": "SECTION 2",
+          "section_title": "OBJECTIVE - This Ordinance aims to include potential members to be added in the Maritime Coordinating Council and make any other amendments deemed necessary",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000116_19",
+            "citation": "Ordinance No. 000116-19 Sec. SECTION 2",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0002,
+            "p_entailment": 0.9961,
+            "p_neutral": 0.0037
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000116-19 Sec. SECTION 2",
+          "top1_p_contradiction": 0.0002
+        },
+        {
+          "section_number": "SECTION 3",
+          "section_title": "AMENDMENT - Section 4 (Composition of Maritime Council) of Ordinance No. 0362-17, Series of 2017, otherwise known as the \"Maritime Coordinating Council of Davao City\" shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000362_17",
+            "citation": "Ordinance No. 000362-17 Sec. SECTION 1",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0009,
+            "p_entailment": 0.9927,
+            "p_neutral": 0.0064
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000362-17 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "Section 4",
+          "section_title": "(Power and Functions)",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_000362_17",
+            "citation": "Ordinance No. 000362-17 Sec. SECTION 4",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0381,
+            "p_entailment": 0.9157,
+            "p_neutral": 0.0461
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000362-17 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0381
+        }
+      ]
+    },
+    {
+      "case_id": "HORIZ-03",
+      "amendatory_ordinance": "Ordinance No. 0349-23",
+      "enactment_id": "davao_ordinance_no_0349_23_amendment_cpdo",
+      "domain_label": "City Planning & Development Office",
+      "target_prior_ordinances": [
+        "0185-23"
+      ],
+      "operative_sections": 12,
+      "sections_hit_top8": 6,
+      "sections_hit_top50": 8,
+      "doc_hit_top8": true,
+      "doc_hit_top50": true,
+      "best_target_rank": 1,
+      "sections_flagged_contradiction_top8": 2,
+      "latency_s": 38.45,
+      "section_details": [
+        {
+          "section_number": "SECTION 2",
+          "section_title": "DECLARATION OF POLICIES",
+          "hit_top8": false,
+          "hit_top50": true,
+          "best_target_rank": 11,
+          "target_nli": {
+            "rank": 11,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. Section 16",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0017,
+            "p_entailment": 0.9894,
+            "p_neutral": 0.009
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 068-19 Sec. Section 2",
+          "top1_p_contradiction": 0.0341
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000382-18 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0171
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "C: The GIS Division shall be composed of the following personnel",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1206,
+            "p_entailment": 0.6505,
+            "p_neutral": 0.2289
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0873-22 Sec. SECTION 10",
+          "top1_p_contradiction": 0.1609
+        },
+        {
+          "section_number": "Section 7",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000382-18 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0279
+        },
+        {
+          "section_number": "Section 7",
+          "section_title": "B: The following positions shall be created under the Geographic Information System Division",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 2,
+          "target_nli": {
+            "rank": 2,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1068,
+            "p_entailment": 0.7755,
+            "p_neutral": 0.1178
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0742-21 Sec. SECTION 11",
+          "top1_p_contradiction": 0.3204
+        },
+        {
+          "section_number": "Section 8",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 8",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.6129,
+            "p_entailment": 0.1859,
+            "p_neutral": 0.2012
+          },
+          "top8_flagged_count": 6,
+          "top1_citation": "Ordinance No. 0185-23 Sec. SECTION 8",
+          "top1_p_contradiction": 0.6129
+        },
+        {
+          "section_number": "SECTION 2",
+          "section_title": "DECLARATION OF POLICIES",
+          "hit_top8": false,
+          "hit_top50": true,
+          "best_target_rank": 11,
+          "target_nli": {
+            "rank": 11,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. Section 16",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0017,
+            "p_entailment": 0.9894,
+            "p_neutral": 0.009
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 068-19 Sec. Section 2",
+          "top1_p_contradiction": 0.0341
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000382-18 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0171
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "C: The GIS Division shall be composed of the following personnel",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1206,
+            "p_entailment": 0.6505,
+            "p_neutral": 0.2289
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0873-22 Sec. SECTION 10",
+          "top1_p_contradiction": 0.1609
+        },
+        {
+          "section_number": "Section 7",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000382-18 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0279
+        },
+        {
+          "section_number": "Section 7",
+          "section_title": "B: The following positions shall be created under the Geographic Information System Division",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 2,
+          "target_nli": {
+            "rank": 2,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1068,
+            "p_entailment": 0.7755,
+            "p_neutral": 0.1178
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0742-21 Sec. SECTION 11",
+          "top1_p_contradiction": 0.3204
+        },
+        {
+          "section_number": "Section 8",
+          "section_title": "of Ordinance No. 0185-23, Series of 2023, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0185_23",
+            "citation": "Ordinance No. 0185-23 Sec. SECTION 8",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.6129,
+            "p_entailment": 0.1859,
+            "p_neutral": 0.2012
+          },
+          "top8_flagged_count": 6,
+          "top1_citation": "Ordinance No. 0185-23 Sec. SECTION 8",
+          "top1_p_contradiction": 0.6129
+        }
+      ]
+    },
+    {
+      "case_id": "HORIZ-04",
+      "amendatory_ordinance": "Ordinance No. 0239-23",
+      "enactment_id": "davao_ordinance_no_0239_23_amendment_rewards_system_for_athletes",
+      "domain_label": "Athletes Rewards System",
+      "target_prior_ordinances": [
+        "0102-22"
+      ],
+      "operative_sections": 22,
+      "sections_hit_top8": 18,
+      "sections_hit_top50": 18,
+      "doc_hit_top8": true,
+      "doc_hit_top50": true,
+      "best_target_rank": 1,
+      "sections_flagged_contradiction_top8": 8,
+      "latency_s": 66.58,
+      "section_details": [
+        {
+          "section_number": "SECTION 2",
+          "section_title": "AMENDMENTS - The following Sections of Ordinance No. 102-22, Series of 2022, are hereby amended",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000540-18 Sec. SECTION 3",
+          "top1_p_contradiction": 0.001
+        },
+        {
+          "section_number": "Section 4",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 4",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0016,
+            "p_entailment": 0.9858,
+            "p_neutral": 0.0126
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0016
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 5",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0005,
+            "p_entailment": 0.988,
+            "p_neutral": 0.0115
+          },
+          "top8_flagged_count": 5,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 5",
+          "top1_p_contradiction": 0.0005
+        },
+        {
+          "section_number": "Section 6",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.8328,
+            "p_entailment": 0.0981,
+            "p_neutral": 0.0691
+          },
+          "top8_flagged_count": 8,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+          "top1_p_contradiction": 0.8328
+        },
+        {
+          "section_number": "Section 9",
+          "section_title": "2 of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9923,
+            "p_neutral": 0.0075
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "Section 11",
+          "section_title": "1 of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 11",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0009,
+            "p_entailment": 0.9908,
+            "p_neutral": 0.0083
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 11",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be read as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 025-22 Sec. Section 5",
+          "top1_p_contradiction": 0.1619
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "Documentary Requirements. The concerned athletes and their coaches shall also submit the following documents to the Davao City Sports Office to qualify for the cash award and incentive as contained in this Ordinance",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9951,
+            "p_neutral": 0.0046
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "1. For Athletes",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.001,
+            "p_entailment": 0.9813,
+            "p_neutral": 0.0177
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.001
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "2. For Coaches",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0004,
+            "p_entailment": 0.9922,
+            "p_neutral": 0.0073
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0004
+        },
+        {
+          "section_number": "Section 17",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 4,
+          "target_nli": {
+            "rank": 4,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 16",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.9685,
+            "p_entailment": 0.0091,
+            "p_neutral": 0.0224
+          },
+          "top8_flagged_count": 6,
+          "top1_citation": "Ordinance No. 0367-12 Sec. SECTION 15",
+          "top1_p_contradiction": 0.0114
+        },
+        {
+          "section_number": "SECTION 2",
+          "section_title": "AMENDMENTS - The following Sections of Ordinance No. 102-22, Series of 2022, are hereby amended",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000540-18 Sec. SECTION 3",
+          "top1_p_contradiction": 0.001
+        },
+        {
+          "section_number": "Section 4",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 4",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.002,
+            "p_entailment": 0.9841,
+            "p_neutral": 0.0139
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 4",
+          "top1_p_contradiction": 0.002
+        },
+        {
+          "section_number": "Section 5",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 5",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0005,
+            "p_entailment": 0.988,
+            "p_neutral": 0.0115
+          },
+          "top8_flagged_count": 5,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 5",
+          "top1_p_contradiction": 0.0005
+        },
+        {
+          "section_number": "Section 6",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.8349,
+            "p_entailment": 0.0966,
+            "p_neutral": 0.0685
+          },
+          "top8_flagged_count": 5,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+          "top1_p_contradiction": 0.8349
+        },
+        {
+          "section_number": "Section 9",
+          "section_title": "2 of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9923,
+            "p_neutral": 0.0075
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 9",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "Section 11",
+          "section_title": "1 of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 11",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0009,
+            "p_entailment": 0.9908,
+            "p_neutral": 0.0083
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 11",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be read as follows",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 025-22 Sec. Section 5",
+          "top1_p_contradiction": 0.1619
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "Documentary Requirements. The concerned athletes and their coaches shall also submit the following documents to the Davao City Sports Office to qualify for the cash award and incentive as contained in this Ordinance",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9951,
+            "p_neutral": 0.0046
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "1. For Athletes",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.001,
+            "p_entailment": 0.9813,
+            "p_neutral": 0.0177
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.001
+        },
+        {
+          "section_number": "Section 12",
+          "section_title": "2. For Coaches",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0004,
+            "p_entailment": 0.9922,
+            "p_neutral": 0.0073
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0102-22 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0004
+        },
+        {
+          "section_number": "Section 17",
+          "section_title": "of Ordinance No. 0102-22, Series of 2022, shall be amended as follows",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 4,
+          "target_nli": {
+            "rank": 4,
+            "enactment_id": "davao_ordinance_no_0102_22_(reward_for_athletes)",
+            "citation": "Ordinance No. 0102-22 Sec. SECTION 16",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.9685,
+            "p_entailment": 0.0091,
+            "p_neutral": 0.0224
+          },
+          "top8_flagged_count": 6,
+          "top1_citation": "Ordinance No. 0367-12 Sec. SECTION 15",
+          "top1_p_contradiction": 0.0114
+        }
+      ]
+    },
+    {
+      "case_id": "HORIZ-05",
+      "amendatory_ordinance": "Ordinance No. 0897-22",
+      "enactment_id": "davao_ordinance_no_0897_22_(amend_organic_agri)",
+      "domain_label": "Organic Agriculture Code",
+      "target_prior_ordinances": [
+        "0384-10"
+      ],
+      "operative_sections": 26,
+      "sections_hit_top8": 23,
+      "sections_hit_top50": 23,
+      "doc_hit_top8": true,
+      "doc_hit_top50": true,
+      "best_target_rank": 1,
+      "sections_flagged_contradiction_top8": 13,
+      "latency_s": 190.71,
+      "section_details": [
+        {
+          "section_number": "SECTION 4",
+          "section_title": "DEFINITION OF TERMS As used in this Ordinance the following terms shall mean",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 4,
+          "target_nli": {
+            "rank": 4,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.2738,
+            "p_entailment": 0.3194,
+            "p_neutral": 0.4068
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000624-18 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0139
+        },
+        {
+          "section_number": "SECTION 5",
+          "section_title": "ORGANIC AGRICULTURAL AREAS. Upon effectiveness of this Ordinance, any areas that are being used and cultivated for organic agriculture may remain the same subject to any limitation prescribed by laws and other statutes",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1263,
+            "p_entailment": 0.6739,
+            "p_neutral": 0.1998
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.1263
+        },
+        {
+          "section_number": "SECTION 6",
+          "section_title": "ORGANIC CENTERS. The City Government of Davao, through the City Agriculturist's Office and the City Veterinarian's Office, shall establish, recognize, and support Organic Centers including those initiated by the private sector that will promote, market, and develop organic agriculture",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 6",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0004,
+            "p_entailment": 0.9596,
+            "p_neutral": 0.04
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 6",
+          "top1_p_contradiction": 0.0004
+        },
+        {
+          "section_number": "SECTION 7",
+          "section_title": "CONSERVATION OF INDIGENOUS FARM PRACTICES",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 7",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0003,
+            "p_entailment": 0.9953,
+            "p_neutral": 0.0045
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 7",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "SECTION 8",
+          "section_title": "CONVERSION OF PRIOR AGRICULTURAL LAND TO ORGANIC FARMING",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 2,
+          "target_nli": {
+            "rank": 2,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 5",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0189,
+            "p_entailment": 0.2707,
+            "p_neutral": 0.7104
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000624-18 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0046
+        },
+        {
+          "section_number": "SECTION 9",
+          "section_title": "ORGANIC GENE/SEED BANK",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 8",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0048,
+            "p_entailment": 0.4502,
+            "p_neutral": 0.545
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 8",
+          "top1_p_contradiction": 0.0048
+        },
+        {
+          "section_number": "SECTION 10",
+          "section_title": "PROHIBITION ON RECLASSIFICATION OF ORGANIC ZONES",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 5",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.9954,
+            "p_entailment": 0.0013,
+            "p_neutral": 0.0032
+          },
+          "top8_flagged_count": 6,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 5",
+          "top1_p_contradiction": 0.9954
+        },
+        {
+          "section_number": "SECTION 11",
+          "section_title": "SUPPORT SERVICE TO ORGANIC FARMERS",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 9",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0004,
+            "p_entailment": 0.9963,
+            "p_neutral": 0.0033
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 9",
+          "top1_p_contradiction": 0.0004
+        },
+        {
+          "section_number": "SECTION 12",
+          "section_title": "ACCESS TO CREDIT FOR SMALL AND ORGANIC FARMERS",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 10",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1582,
+            "p_entailment": 0.0862,
+            "p_neutral": 0.7556
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 10",
+          "top1_p_contradiction": 0.1582
+        },
+        {
+          "section_number": "SECTION 13",
+          "section_title": "BIOLOGICAL AND BOTANICAL CONTROL",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 11",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0005,
+            "p_entailment": 0.1355,
+            "p_neutral": 0.864
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 11",
+          "top1_p_contradiction": 0.0005
+        },
+        {
+          "section_number": "SECTION 14",
+          "section_title": "ORGANIC AGRICULTURE DIVISION/SECTION - The City",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0642,
+            "p_entailment": 0.7236,
+            "p_neutral": 0.2122
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0642
+        },
+        {
+          "section_number": "SECTION 15",
+          "section_title": "ORGANIC AGRICULTURE MANAGEMENT COUNCIL - The City",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0443,
+            "p_entailment": 0.8611,
+            "p_neutral": 0.0946
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.0443
+        },
+        {
+          "section_number": "SECTION 16",
+          "section_title": "PARTICIPATORY GUARANTEE SYSTEM - The Participatory",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.8995,
+            "p_entailment": 0.043,
+            "p_neutral": 0.0574
+          },
+          "top8_flagged_count": 2,
+          "top1_citation": "Ordinance No. 000713-21 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0219
+        },
+        {
+          "section_number": "SECTION 17",
+          "section_title": "PARTICIPATORY ORGANIC CERTIFICATE - The farm or",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0651,
+            "p_entailment": 0.7622,
+            "p_neutral": 0.1727
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000006-22 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0152
+        },
+        {
+          "section_number": "SECTION 18",
+          "section_title": "LABELING OF ORGANIC PRODUCE The labeling of organic produce shall be assisted by the City Agriculturist's Office and the City Veterinarian's Office and must contain the name, logo or the seal of the Organic Certifying Body (OCB) and the accreditation number issued by the Bureau of Agriculture and Fisheries Standard (BAFS), expiration date of the produce (\"best before\"), date of production, lot or batch number and quantity of content. The organic label or mark may also include the trade name or registered mark, as defined by the intellectual property laws and the address of the origin of the produce",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0047,
+            "p_entailment": 0.9677,
+            "p_neutral": 0.0275
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000007-22 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0064
+        },
+        {
+          "section_number": "SECTION 19",
+          "section_title": "CORE PGS GROUP - The core Participatory Guarantee Systems (PGS) group shall be registered in the City of Davao. It shall secure the mayor's permit and the possession of such is sufficient proof of registration and the grant of legal personality which shall be limited only to Participatory Guarantee Systems (PGS) transactions. (n)",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000714-21 Sec. SECTION 2",
+          "top1_p_contradiction": 0.0025
+        },
+        {
+          "section_number": "SECTION 20",
+          "section_title": "REGISTRATION OF ORGANIC PRODUCERS, PRODUCE INPUTS AND ORGANIC PROCESSED FOODS - The City Agriculturist's Office and the City Veterinarian's Office shall adopt rules on registration of integrated organic farms and organic inputs by the Bureau of Agriculture and Fisheries Standard (BAFS); Bureau of Plant Industry (BPI) as to the registration of organic seeds, planting materials and crop protection products; Bureau of Aquatic Resources (BAR) as to the registration of organic agriculture farms, livestock, poultry and its feeds; and the Bureau of Fisheries and Aquatic Resources (BFAR) as to the registration of organic fisheries, aquaculture resources and organic aquaculture feeds",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.4848,
+            "p_entailment": 0.2178,
+            "p_neutral": 0.2974
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.4848
+        },
+        {
+          "section_number": "SECTION 21",
+          "section_title": "DUTIES AND RESPONSIBILITIES OF PGS GROUP - Each Participatory Guarantee Systems (PGS) group will enforce the duties and responsibilities set forth by the appropriate government offices. (IRR)",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000714-21 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0012
+        },
+        {
+          "section_number": "SECTION 22",
+          "section_title": "INCENTIVES TO SMALL AND MARGINALIZED FARMERS, SCHOOLS AND BARANGAYS - Pursuant to the mandate of the Amended Organic Agriculture Act of 2020, the Local Government of Davao City shall extend incentives, awards and financial support to small and marginalized farmers, schools and barangays which pursue, promote and practice organic farming. The City Agriculturist's Office and",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.5046,
+            "p_entailment": 0.3287,
+            "p_neutral": 0.1668
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.5046
+        },
+        {
+          "section_number": "SECTION 23",
+          "section_title": "STANDARD SETTING - The City Mayor, through the Organic Agriculture Management Council of the City Agriculturist's Office (CAGRO), shall adopt the organic agriculture standards set forth by the Bureau of Agriculture and Fisheries Standard (BAFS) for Davao City",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.278,
+            "p_entailment": 0.5737,
+            "p_neutral": 0.1484
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.278
+        },
+        {
+          "section_number": "SECTION 24",
+          "section_title": "CAPACITY BUILDING, RESEARCH AND DEVELOPMENT AND EXTENSION - To sustain and broaden the base for the implementation of this Ordinance, it is hereby adopted as a continuous effort, funded by at least five percent (5%) from the budget set aside for organic agriculture as identified in Section 34 of this Ordinance, for capacity-building and training, including the accreditation of institutions for standard-testing and verification. Measures shall also be adopted to encourage integration of organic agriculture in the primary, secondary and tertiary school curricula",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.1573,
+            "p_entailment": 0.4308,
+            "p_neutral": 0.4119
+          },
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.1573
+        },
+        {
+          "section_number": "SECTION 25",
+          "section_title": "PROMOTION OF URBAN ORGANIC AGRICULTURE - The City Agriculturist's Office shall promote organic agriculture in urban areas, utilizing new technologies and taking advantage of ecological solid waste",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.7227,
+            "p_entailment": 0.1151,
+            "p_neutral": 0.1622
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+          "top1_p_contradiction": 0.7227
+        },
+        {
+          "section_number": "SECTION 26",
+          "section_title": "AWARENESS RAISING PROGRAM - The City Government of Davao, through the City Agriculturist's Office and City Veterinarian's Office, shall raise awareness program on the benefits of organic farming for health and ecology",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 2,
+          "target_nli": {
+            "rank": 2,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.7178,
+            "p_entailment": 0.128,
+            "p_neutral": 0.1542
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000716-21 Sec. SECTION 1",
+          "top1_p_contradiction": 0.0613
+        },
+        {
+          "section_number": "SECTION 27",
+          "section_title": "PURPOSE - The City Government of Davao encourages those doing business in the organic agriculture sector to build and promote responsible disposal of organic waste in order to protect the environment, public health, safety, comfort, convenience, and the general welfare of the locals",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 1,
+          "target_nli": {
+            "rank": 1,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 6",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0009,
+            "p_entailment": 0.9876,
+            "p_neutral": 0.0115
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 0384-10 Sec. SECTION 6",
+          "top1_p_contradiction": 0.0009
+        },
+        {
+          "section_number": "SECTION 28",
+          "section_title": "COMPOST SITE - The composting site shall be located within the owner's property and designed so that seepage from the compost will not run into public or private streets, drainage ditches, water retention basins, and streams",
+          "hit_top8": false,
+          "hit_top50": false,
+          "best_target_rank": null,
+          "target_nli": null,
+          "top8_flagged_count": 0,
+          "top1_citation": "Ordinance No. 000716-21 Sec. SECTION 3",
+          "top1_p_contradiction": 0.0003
+        },
+        {
+          "section_number": "SECTION 29",
+          "section_title": "WASTE PROCESSING CENTER - A waste processing center shall be established for the processing of organic waste materials",
+          "hit_top8": true,
+          "hit_top50": true,
+          "best_target_rank": 3,
+          "target_nli": {
+            "rank": 3,
+            "enactment_id": "davao_ordinance_no_0384_10",
+            "citation": "Ordinance No. 0384-10 Sec. SECTION 12",
+            "is_target_prior": true,
+            "stage1_score": 0.0,
+            "p_contradiction": 0.0649,
+            "p_entailment": 0.3827,
+            "p_neutral": 0.5524
+          },
+          "top8_flagged_count": 1,
+          "top1_citation": "Ordinance No. 000010-22 Sec. SECTION 4",
+          "top1_p_contradiction": 0.0454
+        }
+      ]
+    }
+  ]
+}

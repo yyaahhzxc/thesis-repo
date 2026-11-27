@@ -1,0 +1,756 @@
+{
+  "tier2": {
+    "k=8": {
+      "documents_evaluated": 6,
+      "provisions_evaluated": 52,
+      "documents_flagged": 6,
+      "document_screening_recall": 100.0,
+      "total_ui_conflict_pairs": 47,
+      "exact_answer_key_statute_matches": 4,
+      "binary_confusion_matrix": {
+        "true_positives": 7,
+        "false_positives": 5,
+        "true_negatives": 40,
+        "false_negatives": 0
+      },
+      "binary_metrics": {
+        "contradiction_precision": 0.5833,
+        "contradiction_recall": 1.0,
+        "contradiction_f1": 0.7368,
+        "cost_sensitive_f2": 0.875,
+        "section_level_specificity_pct": 88.89,
+        "binary_screening_accuracy_pct": 90.38
+      },
+      "three_class_metrics": {
+        "three_class_accuracy_pct": 73.08,
+        "three_class_correct": 38,
+        "macro_f1": 0.7108,
+        "per_class_performance": {
+          "Neutral": {
+            "support": 23,
+            "tp": 22,
+            "fp": 9,
+            "fn": 1,
+            "precision": 0.7097,
+            "recall": 0.9565,
+            "f1": 0.8148
+          },
+          "Entailment": {
+            "support": 22,
+            "tp": 9,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.4091,
+            "f1": 0.5806
+          },
+          "Contradiction": {
+            "support": 7,
+            "tp": 7,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.5833,
+            "recall": 1.0,
+            "f1": 0.7368
+          }
+        }
+      },
+      "total_latency_s": 197.41
+    },
+    "k=15": {
+      "documents_evaluated": 6,
+      "provisions_evaluated": 52,
+      "documents_flagged": 6,
+      "document_screening_recall": 100.0,
+      "total_ui_conflict_pairs": 88,
+      "exact_answer_key_statute_matches": 4,
+      "binary_confusion_matrix": {
+        "true_positives": 7,
+        "false_positives": 9,
+        "true_negatives": 36,
+        "false_negatives": 0
+      },
+      "binary_metrics": {
+        "contradiction_precision": 0.4375,
+        "contradiction_recall": 1.0,
+        "contradiction_f1": 0.6087,
+        "cost_sensitive_f2": 0.7955,
+        "section_level_specificity_pct": 80.0,
+        "binary_screening_accuracy_pct": 82.69
+      },
+      "three_class_metrics": {
+        "three_class_accuracy_pct": 71.15,
+        "three_class_correct": 37,
+        "macro_f1": 0.6764,
+        "per_class_performance": {
+          "Neutral": {
+            "support": 23,
+            "tp": 21,
+            "fp": 6,
+            "fn": 2,
+            "precision": 0.7778,
+            "recall": 0.913,
+            "f1": 0.84
+          },
+          "Entailment": {
+            "support": 22,
+            "tp": 9,
+            "fp": 0,
+            "fn": 13,
+            "precision": 1.0,
+            "recall": 0.4091,
+            "f1": 0.5806
+          },
+          "Contradiction": {
+            "support": 7,
+            "tp": 7,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.4375,
+            "recall": 1.0,
+            "f1": 0.6087
+          }
+        }
+      },
+      "total_latency_s": 360.8
+    },
+    "k=25": {
+      "documents_evaluated": 6,
+      "provisions_evaluated": 52,
+      "documents_flagged": 6,
+      "document_screening_recall": 100.0,
+      "total_ui_conflict_pairs": 145,
+      "exact_answer_key_statute_matches": 4,
+      "binary_confusion_matrix": {
+        "true_positives": 7,
+        "false_positives": 10,
+        "true_negatives": 35,
+        "false_negatives": 0
+      },
+      "binary_metrics": {
+        "contradiction_precision": 0.4118,
+        "contradiction_recall": 1.0,
+        "contradiction_f1": 0.5833,
+        "cost_sensitive_f2": 0.7778,
+        "section_level_specificity_pct": 77.78,
+        "binary_screening_accuracy_pct": 80.77
+      },
+      "three_class_metrics": {
+        "three_class_accuracy_pct": 69.23,
+        "three_class_correct": 36,
+        "macro_f1": 0.6522,
+        "per_class_performance": {
+          "Neutral": {
+            "support": 23,
+            "tp": 21,
+            "fp": 6,
+            "fn": 2,
+            "precision": 0.7778,
+            "recall": 0.913,
+            "f1": 0.84
+          },
+          "Entailment": {
+            "support": 22,
+            "tp": 8,
+            "fp": 0,
+            "fn": 14,
+            "precision": 1.0,
+            "recall": 0.3636,
+            "f1": 0.5333
+          },
+          "Contradiction": {
+            "support": 7,
+            "tp": 7,
+            "fp": 10,
+            "fn": 0,
+            "precision": 0.4118,
+            "recall": 1.0,
+            "f1": 0.5833
+          }
+        }
+      },
+      "total_latency_s": 592.87
+    },
+    "k=50": {
+      "documents_evaluated": 6,
+      "provisions_evaluated": 52,
+      "documents_flagged": 6,
+      "document_screening_recall": 100.0,
+      "total_ui_conflict_pairs": 252,
+      "exact_answer_key_statute_matches": 4,
+      "binary_confusion_matrix": {
+        "true_positives": 7,
+        "false_positives": 11,
+        "true_negatives": 34,
+        "false_negatives": 0
+      },
+      "binary_metrics": {
+        "contradiction_precision": 0.3889,
+        "contradiction_recall": 1.0,
+        "contradiction_f1": 0.56,
+        "cost_sensitive_f2": 0.7609,
+        "section_level_specificity_pct": 75.56,
+        "binary_screening_accuracy_pct": 78.85
+      },
+      "three_class_metrics": {
+        "three_class_accuracy_pct": 67.31,
+        "three_class_correct": 35,
+        "macro_f1": 0.6276,
+        "per_class_performance": {
+          "Neutral": {
+            "support": 23,
+            "tp": 21,
+            "fp": 6,
+            "fn": 2,
+            "precision": 0.7778,
+            "recall": 0.913,
+            "f1": 0.84
+          },
+          "Entailment": {
+            "support": 22,
+            "tp": 7,
+            "fp": 0,
+            "fn": 15,
+            "precision": 1.0,
+            "recall": 0.3182,
+            "f1": 0.4828
+          },
+          "Contradiction": {
+            "support": 7,
+            "tp": 7,
+            "fp": 11,
+            "fn": 0,
+            "precision": 0.3889,
+            "recall": 1.0,
+            "f1": 0.56
+          }
+        }
+      },
+      "total_latency_s": 1140.17
+    }
+  },
+  "tier3_std8": {
+    "k=8": {
+      "invalidated_std8_recall": "4/4",
+      "control_sections_cleared": 47,
+      "control_sections_total": 92,
+      "control_clearance_pct": 51.1,
+      "control_ui_pairs": 139,
+      "std8_total_ui_pairs": 183,
+      "total_latency_s": 594.89,
+      "per_case": {
+        "DAVAO-TIER3-01": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 10,
+          "problematic_sections": [
+            2,
+            5
+          ]
+        },
+        "DAVAO-TIER3-02": {
+          "substantive_sections": 45,
+          "total_conflicts_found": 63,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            13,
+            14,
+            19,
+            20,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            38,
+            40,
+            41,
+            44,
+            46,
+            48
+          ]
+        },
+        "DAVAO-TIER3-05": {
+          "substantive_sections": 18,
+          "total_conflicts_found": 41,
+          "problematic_sections": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            21,
+            23
+          ]
+        },
+        "DAVAO-TIER3-06": {
+          "substantive_sections": 6,
+          "total_conflicts_found": 6,
+          "problematic_sections": [
+            5,
+            7
+          ]
+        },
+        "DAVAO-TIER3-07": {
+          "substantive_sections": 7,
+          "total_conflicts_found": 3,
+          "problematic_sections": [
+            4,
+            10
+          ]
+        },
+        "DAVAO-TIER3-08": {
+          "substantive_sections": 22,
+          "total_conflicts_found": 32,
+          "problematic_sections": [
+            4,
+            7,
+            9,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18
+          ]
+        },
+        "SC-PHIL-09": {
+          "substantive_sections": 5,
+          "total_conflicts_found": 15,
+          "problematic_sections": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "SC-PHIL-10": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 13,
+          "problematic_sections": [
+            1,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    "k=15": {
+      "invalidated_std8_recall": "4/4",
+      "control_sections_cleared": 35,
+      "control_sections_total": 92,
+      "control_clearance_pct": 38.0,
+      "control_ui_pairs": 266,
+      "std8_total_ui_pairs": 345,
+      "total_latency_s": 1077.46,
+      "per_case": {
+        "DAVAO-TIER3-01": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 18,
+          "problematic_sections": [
+            2,
+            5
+          ]
+        },
+        "DAVAO-TIER3-02": {
+          "substantive_sections": 45,
+          "total_conflicts_found": 128,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            36,
+            38,
+            39,
+            40,
+            41,
+            44,
+            46,
+            48
+          ]
+        },
+        "DAVAO-TIER3-05": {
+          "substantive_sections": 18,
+          "total_conflicts_found": 77,
+          "problematic_sections": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            23
+          ]
+        },
+        "DAVAO-TIER3-06": {
+          "substantive_sections": 6,
+          "total_conflicts_found": 10,
+          "problematic_sections": [
+            5,
+            7
+          ]
+        },
+        "DAVAO-TIER3-07": {
+          "substantive_sections": 7,
+          "total_conflicts_found": 7,
+          "problematic_sections": [
+            4,
+            5,
+            6,
+            10
+          ]
+        },
+        "DAVAO-TIER3-08": {
+          "substantive_sections": 22,
+          "total_conflicts_found": 54,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        "SC-PHIL-09": {
+          "substantive_sections": 5,
+          "total_conflicts_found": 26,
+          "problematic_sections": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "SC-PHIL-10": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 25,
+          "problematic_sections": [
+            1,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    "k=25": {
+      "invalidated_std8_recall": "4/4",
+      "control_sections_cleared": 29,
+      "control_sections_total": 92,
+      "control_clearance_pct": 31.5,
+      "control_ui_pairs": 463,
+      "std8_total_ui_pairs": 588,
+      "total_latency_s": 1746.95,
+      "per_case": {
+        "DAVAO-TIER3-01": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 30,
+          "problematic_sections": [
+            2,
+            5,
+            7
+          ]
+        },
+        "DAVAO-TIER3-02": {
+          "substantive_sections": 45,
+          "total_conflicts_found": 231,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            44,
+            45,
+            46,
+            48
+          ]
+        },
+        "DAVAO-TIER3-05": {
+          "substantive_sections": 18,
+          "total_conflicts_found": 146,
+          "problematic_sections": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            23
+          ]
+        },
+        "DAVAO-TIER3-06": {
+          "substantive_sections": 6,
+          "total_conflicts_found": 17,
+          "problematic_sections": [
+            5,
+            7,
+            8
+          ]
+        },
+        "DAVAO-TIER3-07": {
+          "substantive_sections": 7,
+          "total_conflicts_found": 9,
+          "problematic_sections": [
+            4,
+            5,
+            6,
+            8,
+            10
+          ]
+        },
+        "DAVAO-TIER3-08": {
+          "substantive_sections": 22,
+          "total_conflicts_found": 77,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        "SC-PHIL-09": {
+          "substantive_sections": 5,
+          "total_conflicts_found": 39,
+          "problematic_sections": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "SC-PHIL-10": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 39,
+          "problematic_sections": [
+            1,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    "k=50": {
+      "invalidated_std8_recall": "4/4",
+      "control_sections_cleared": 25,
+      "control_sections_total": 92,
+      "control_clearance_pct": 27.2,
+      "control_ui_pairs": 768,
+      "std8_total_ui_pairs": 996,
+      "total_latency_s": 2899.96,
+      "per_case": {
+        "DAVAO-TIER3-01": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 63,
+          "problematic_sections": [
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        "DAVAO-TIER3-02": {
+          "substantive_sections": 45,
+          "total_conflicts_found": 388,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            35,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            48
+          ]
+        },
+        "DAVAO-TIER3-05": {
+          "substantive_sections": 18,
+          "total_conflicts_found": 242,
+          "problematic_sections": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            23
+          ]
+        },
+        "DAVAO-TIER3-06": {
+          "substantive_sections": 6,
+          "total_conflicts_found": 27,
+          "problematic_sections": [
+            5,
+            7,
+            8
+          ]
+        },
+        "DAVAO-TIER3-07": {
+          "substantive_sections": 7,
+          "total_conflicts_found": 22,
+          "problematic_sections": [
+            4,
+            5,
+            6,
+            8,
+            10
+          ]
+        },
+        "DAVAO-TIER3-08": {
+          "substantive_sections": 22,
+          "total_conflicts_found": 116,
+          "problematic_sections": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18
+          ]
+        },
+        "SC-PHIL-09": {
+          "substantive_sections": 5,
+          "total_conflicts_found": 71,
+          "problematic_sections": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        "SC-PHIL-10": {
+          "substantive_sections": 4,
+          "total_conflicts_found": 67,
+          "problematic_sections": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    }
+  }
+}

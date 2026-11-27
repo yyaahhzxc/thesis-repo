@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "ordinances_tested": 3,
+    "matched_operative_sections": 10,
+    "mean_top8_jaccard": 0.322,
+    "mean_top50_jaccard": 0.3354,
+    "shared_top8_pairs_compared": 35,
+    "mean_abs_delta_p_contradiction": 0.0584,
+    "max_abs_delta_p_contradiction": 0.3951,
+    "total_gt_flags": 16,
+    "total_raw_flags": 18,
+    "verdict_flips": 2,
+    "verdict_consistency_pct": 80.0,
+    "total_elapsed_s": 260.81
+  },
+  "ordinances": [
+    {
+      "ordinance_id": "Ordinance No. 000044-56 (1956)",
+      "wer_pct": 12.46,
+      "cer_pct": 7.81,
+      "gt_total_sections": 7,
+      "raw_total_sections": 7,
+      "gt_operative_sections": 4,
+      "raw_operative_sections": 4,
+      "matched_operative_sections": 4,
+      "gt_flags": 10,
+      "raw_flags": 10,
+      "gt_flagged_sections": [
+        1,
+        2,
+        4,
+        4,
+        5
+      ],
+      "raw_flagged_sections": [
+        2,
+        4,
+        4,
+        5
+      ],
+      "gt_latency_s": 54.57,
+      "raw_latency_s": 80.38,
+      "mean_top8_jaccard": 0.2647,
+      "mean_top50_jaccard": 0.2637,
+      "verdict_flips": 1,
+      "section_comparisons": [
+        {
+          "sec_num": 1,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "NEUTRAL",
+          "verdict_flipped": true,
+          "top8_jaccard": 0.2308,
+          "top50_jaccard": 0.2308,
+          "shared_top8_count": 3,
+          "mean_abs_delta_p": 0.1345,
+          "max_abs_delta_p": 0.3951
+        },
+        {
+          "sec_num": 2,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.4545,
+          "top50_jaccard": 0.5208,
+          "shared_top8_count": 5,
+          "mean_abs_delta_p": 0.0176,
+          "max_abs_delta_p": 0.0424
+        },
+        {
+          "sec_num": 4,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.2308,
+          "top50_jaccard": 0.1364,
+          "shared_top8_count": 3,
+          "mean_abs_delta_p": 0.0515,
+          "max_abs_delta_p": 0.096
+        },
+        {
+          "sec_num": 5,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.1429,
+          "top50_jaccard": 0.1667,
+          "shared_top8_count": 2,
+          "mean_abs_delta_p": 0.1839,
+          "max_abs_delta_p": 0.3311
+        }
+      ]
+    },
+    {
+      "ordinance_id": "Ordinance No. 000332-68 (1968)",
+      "wer_pct": 11.64,
+      "cer_pct": 6.22,
+      "gt_total_sections": 2,
+      "raw_total_sections": 2,
+      "gt_operative_sections": 2,
+      "raw_operative_sections": 2,
+      "matched_operative_sections": 2,
+      "gt_flags": 1,
+      "raw_flags": 1,
+      "gt_flagged_sections": [
+        1
+      ],
+      "raw_flagged_sections": [
+        1
+      ],
+      "gt_latency_s": 17.03,
+      "raw_latency_s": 17.67,
+      "mean_top8_jaccard": 0.2987,
+      "mean_top50_jaccard": 0.3219,
+      "verdict_flips": 0,
+      "section_comparisons": [
+        {
+          "sec_num": 1,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.4545,
+          "top50_jaccard": 0.5962,
+          "shared_top8_count": 5,
+          "mean_abs_delta_p": 0.058,
+          "max_abs_delta_p": 0.2192
+        },
+        {
+          "sec_num": 3,
+          "gt_verdict": "NEUTRAL",
+          "raw_verdict": "NEUTRAL",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.1429,
+          "top50_jaccard": 0.0476,
+          "shared_top8_count": 2,
+          "mean_abs_delta_p": 0.0004,
+          "max_abs_delta_p": 0.0007
+        }
+      ]
+    },
+    {
+      "ordinance_id": "Ordinance No. 0166-81 (1981)",
+      "wer_pct": 20.17,
+      "cer_pct": 13.07,
+      "gt_total_sections": 4,
+      "raw_total_sections": 5,
+      "gt_operative_sections": 4,
+      "raw_operative_sections": 5,
+      "matched_operative_sections": 4,
+      "gt_flags": 5,
+      "raw_flags": 7,
+      "gt_flagged_sections": [
+        1,
+        2,
+        5
+      ],
+      "raw_flagged_sections": [
+        1,
+        3,
+        5
+      ],
+      "gt_latency_s": 35.99,
+      "raw_latency_s": 45.11,
+      "mean_top8_jaccard": 0.391,
+      "mean_top50_jaccard": 0.4139,
+      "verdict_flips": 1,
+      "section_comparisons": [
+        {
+          "sec_num": 1,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 1.0,
+          "top50_jaccard": 0.8776,
+          "shared_top8_count": 8,
+          "mean_abs_delta_p": 0.0722,
+          "max_abs_delta_p": 0.3483
+        },
+        {
+          "sec_num": 2,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "NEUTRAL",
+          "verdict_flipped": true,
+          "top8_jaccard": 0.0,
+          "top50_jaccard": 0.0741,
+          "shared_top8_count": 0,
+          "mean_abs_delta_p": null,
+          "max_abs_delta_p": null
+        },
+        {
+          "sec_num": 4,
+          "gt_verdict": "ENTAILMENT",
+          "raw_verdict": "ENTAILMENT",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.2308,
+          "top50_jaccard": 0.4615,
+          "shared_top8_count": 3,
+          "mean_abs_delta_p": 0.0035,
+          "max_abs_delta_p": 0.0064
+        },
+        {
+          "sec_num": 5,
+          "gt_verdict": "CONTRADICTION",
+          "raw_verdict": "CONTRADICTION",
+          "verdict_flipped": false,
+          "top8_jaccard": 0.3333,
+          "top50_jaccard": 0.2424,
+          "shared_top8_count": 4,
+          "mean_abs_delta_p": 0.0382,
+          "max_abs_delta_p": 0.1217
+        }
+      ]
+    }
+  ]
+}

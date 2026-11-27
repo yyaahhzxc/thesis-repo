@@ -37,6 +37,12 @@ main(*).pdf
 # Presentation slides excluded
 presentation slide/
 
+# Local-only peer defense papers, sample bills, and untracked scratch audits
+docs/local_only/
+cs-ds defense papers/
+HB11758*.pdf
+output/hb11758_unnerfed_audit.json
+
 # LaTeX Auxiliary Build Files
 *.aux
 *.log

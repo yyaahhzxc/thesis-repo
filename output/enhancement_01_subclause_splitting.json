@@ -1,0 +1,409 @@
+{
+  "summary": {
+    "national_provisions_total": 164640,
+    "over_512_token_provisions": 7453,
+    "over_512_pct": 4.53,
+    "generated_subclauses": 56402,
+    "augmented_national_index_size": 213589,
+    "subclause_encode_s": 1672.71,
+    "bm25_rebuild_s": 11.09,
+    "all_17_queries": {
+      "queries": 17,
+      "unsplit_hit8": 9,
+      "subclause_hit8": 8,
+      "unsplit_hit50": 11,
+      "subclause_hit50": 9,
+      "unsplit_mrr": 0.3341,
+      "subclause_mrr": 0.3076
+    },
+    "tier2_7_queries": {
+      "queries": 7,
+      "unsplit_hit8": 4,
+      "subclause_hit8": 4,
+      "unsplit_hit50": 4,
+      "subclause_hit50": 4,
+      "unsplit_mrr": 0.3783,
+      "subclause_mrr": 0.3817
+    },
+    "tier3_10_queries": {
+      "queries": 10,
+      "unsplit_hit8": 5,
+      "subclause_hit8": 4,
+      "unsplit_hit50": 7,
+      "subclause_hit50": 5,
+      "unsplit_mrr": 0.3032,
+      "subclause_mrr": 0.2558
+    },
+    "over_512_queries_only": {
+      "queries": 8,
+      "unsplit_hit8": 2,
+      "subclause_hit8": 2,
+      "unsplit_hit50": 4,
+      "subclause_hit50": 2,
+      "unsplit_mrr": 0.1521,
+      "subclause_mrr": 0.1491
+    },
+    "total_elapsed_s": 1865.44
+  },
+  "stage1_comparison": [
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-01 Sec.9",
+      "target_pids": [
+        "nat_ra_8485_1998_sec_6",
+        "nat_ra_9482_2007_sec_7"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 2,
+      "subclause_best_rank": 2,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-01 Sec.13",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_458"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 989,
+      "subclause_best_rank": 663,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-02 Sec.8",
+      "target_pids": [
+        "nat_ra_10173_2012_sec_13",
+        "nat_ra_10173_2012_sec_16"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 7,
+      "subclause_best_rank": 6,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-03 Sec.4",
+      "target_pids": [
+        "nat_ra_10121_2010_sec_21",
+        "nat_ra_7160_1991_sec_324"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 1,
+      "subclause_best_rank": 1,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-04 Sec.8",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_133",
+        "nat_ra_7160_1991_sec_192"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 402,
+      "subclause_best_rank": 811,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-05 Sec.4",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_133",
+        "nat_ra_7160_1991_sec_21"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 690,
+      "subclause_best_rank": 360,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier2",
+      "case_id": "DRAFT-ORD-2026-06 Sec.4",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_20",
+        "nat_ra_6657_1988_sec_65",
+        "nat_eo_124_1993_sec_1"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 1,
+      "subclause_best_rank": 1,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-01 Sec.5",
+      "gold_label": "Contradiction",
+      "target_pids": [
+        "nat_pd_1144_1977_sec_6"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 918,
+      "subclause_best_rank": 270,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-02 Sec.7",
+      "gold_label": "Entailment",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_458"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 49,
+      "subclause_best_rank": 268,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": true,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-03 Sec.69",
+      "gold_label": "Neutral",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_143"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 1,
+      "subclause_best_rank": 1,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-04 Sec.423",
+      "gold_label": "Contradiction",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_195"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 2,
+      "subclause_best_rank": 3,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-05 Sec.8",
+      "gold_label": "Entailment",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_193",
+        "nat_ra_7160_1991_sec_234"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 1,
+      "subclause_best_rank": 1,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-06 Sec.5",
+      "gold_label": "Contradiction",
+      "target_pids": [
+        "nat_ra_7942_1995_sec_4",
+        "nat_ra_7942_1995_sec_27"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 1988,
+      "subclause_best_rank": 1270,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-07 Sec.4",
+      "gold_label": "Entailment",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_16",
+        "nat_ra_9211_2003_sec_5"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 5,
+      "subclause_best_rank": 6,
+      "unsplit_hit8": true,
+      "subclause_hit8": true,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "DAVAO-TIER3-08 Sec.7",
+      "gold_label": "Entailment",
+      "target_pids": [
+        "nat_ra_4136_1964_sec_35",
+        "nat_ra_4136_1964_sec_38"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 4,
+      "subclause_best_rank": 31,
+      "unsplit_hit8": true,
+      "subclause_hit8": false,
+      "unsplit_hit50": true,
+      "subclause_hit50": true
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "SC-PHIL-09 Sec.1",
+      "gold_label": "Contradiction",
+      "target_pids": [
+        "nat_pd_1869_1983_sec_1",
+        "nat_pd_1869_1983_sec_10",
+        "nat_ra_7160_1991_sec_5"
+      ],
+      "has_over512_target": false,
+      "unsplit_best_rank": 84,
+      "subclause_best_rank": 280,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": false,
+      "subclause_hit50": false
+    },
+    {
+      "suite": "Tier3",
+      "case_id": "SC-PHIL-10 Sec.1",
+      "gold_label": "Contradiction",
+      "target_pids": [
+        "nat_ra_7160_1991_sec_458"
+      ],
+      "has_over512_target": true,
+      "unsplit_best_rank": 21,
+      "subclause_best_rank": 74,
+      "unsplit_hit8": false,
+      "subclause_hit8": false,
+      "unsplit_hit50": true,
+      "subclause_hit50": false
+    }
+  ],
+  "stage2_over512_comparison": [
+    {
+      "case_id": "DRAFT-ORD-2026-01 Sec.13",
+      "pid": "nat_ra_7160_1991_sec_458",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 458",
+      "est_tokens": 3858,
+      "num_subclauses": 40,
+      "unsplit_rank": 989,
+      "subclause_rank": 663,
+      "p_contra_unsplit": 6.89,
+      "p_contra_top1_subclause": 13.0,
+      "p_contra_oracle_best_subclause": 50.41
+    },
+    {
+      "case_id": "DRAFT-ORD-2026-02 Sec.8",
+      "pid": "nat_ra_10173_2012_sec_16",
+      "citation": "REPUBLIC ACT NO. 10173 Section 16",
+      "est_tokens": 785,
+      "num_subclauses": 8,
+      "unsplit_rank": 25,
+      "subclause_rank": 170,
+      "p_contra_unsplit": 98.53,
+      "p_contra_top1_subclause": 99.56,
+      "p_contra_oracle_best_subclause": 99.87
+    },
+    {
+      "case_id": "DRAFT-ORD-2026-04 Sec.8",
+      "pid": "nat_ra_7160_1991_sec_133",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 133",
+      "est_tokens": 547,
+      "num_subclauses": 8,
+      "unsplit_rank": 402,
+      "subclause_rank": 811,
+      "p_contra_unsplit": 0.41,
+      "p_contra_top1_subclause": 0.09,
+      "p_contra_oracle_best_subclause": 0.15
+    },
+    {
+      "case_id": "DRAFT-ORD-2026-05 Sec.4",
+      "pid": "nat_ra_7160_1991_sec_133",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 133",
+      "est_tokens": 547,
+      "num_subclauses": 8,
+      "unsplit_rank": 690,
+      "subclause_rank": 6242,
+      "p_contra_unsplit": 8.92,
+      "p_contra_top1_subclause": 1.25,
+      "p_contra_oracle_best_subclause": 3.62
+    },
+    {
+      "case_id": "DAVAO-TIER3-01 (Contradiction)",
+      "pid": "nat_pd_1144_1977_sec_6",
+      "citation": "PRESIDENTIAL DECREE No. 1144 Section 6",
+      "est_tokens": 1330,
+      "num_subclauses": 17,
+      "unsplit_rank": 918,
+      "subclause_rank": 270,
+      "p_contra_unsplit": 8.32,
+      "p_contra_top1_subclause": 5.45,
+      "p_contra_oracle_best_subclause": 24.98
+    },
+    {
+      "case_id": "DAVAO-TIER3-02 (Entailment)",
+      "pid": "nat_ra_7160_1991_sec_458",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 458",
+      "est_tokens": 3858,
+      "num_subclauses": 40,
+      "unsplit_rank": 49,
+      "subclause_rank": 268,
+      "p_contra_unsplit": 14.86,
+      "p_contra_top1_subclause": 77.83,
+      "p_contra_oracle_best_subclause": 98.83
+    },
+    {
+      "case_id": "DAVAO-TIER3-03 (Neutral)",
+      "pid": "nat_ra_7160_1991_sec_143",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 143",
+      "est_tokens": 1353,
+      "num_subclauses": 8,
+      "unsplit_rank": 1,
+      "subclause_rank": 1,
+      "p_contra_unsplit": 0.22,
+      "p_contra_top1_subclause": 0.28,
+      "p_contra_oracle_best_subclause": 28.29
+    },
+    {
+      "case_id": "SC-PHIL-10 (Contradiction)",
+      "pid": "nat_ra_7160_1991_sec_458",
+      "citation": "Republic Act No. 7160 October 10, 1991 Section 458",
+      "est_tokens": 3858,
+      "num_subclauses": 40,
+      "unsplit_rank": 21,
+      "subclause_rank": 74,
+      "p_contra_unsplit": 4.29,
+      "p_contra_top1_subclause": 63.24,
+      "p_contra_oracle_best_subclause": 99.89
+    }
+  ]
+}

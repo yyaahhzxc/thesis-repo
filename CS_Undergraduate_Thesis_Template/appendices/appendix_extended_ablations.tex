@@ -1,0 +1,186 @@
+% !TeX root = ../main.tex
+\chapter[Extended Ablation Artifacts]{Extended Diagnostic Ablation and Sensitivity Artifacts}
+\label{app:extended_ablations}
+
+This appendix compiles the itemized tables from the five extended diagnostic ablations and sensitivity evaluations stored in \texttt{output/enhancement\_01\_subclause\_splitting.json} through \texttt{output/enhancement\_05\_ocr\_noise\_sensitivity.json}.
+
+\section{Sub-Section Clause Splitting Ablation}
+\label{sec:app_ext_subclause}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3.0pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[Stage 1 Retrieval Comparison under Sub-Clause Splitting]{Stage~1 Hybrid Retrieval Rank and Recall Comparison between Unsplit Provisions ($N = 164,640$) and Sub-Clause Split Indexing ($N = 213,589$) across Tier~2 and Tier~3 Queries ($N = 17$)}
+    \label{tab:app_ext_subclause_s1}
+    \begin{tabularx}{\linewidth}{@{} l >{\RaggedRight\arraybackslash}X c r r c c @{}}
+        \toprule
+        \textbf{Suite} & \textbf{Query Section} & \textbf{$>$512 Target} & \textbf{Unsplit Rank} & \textbf{Split Rank} & \textbf{Hit@8 (U / S)} & \textbf{Hit@50 (U / S)} \\
+        \midrule
+        Tier~2 & \texttt{DRAFT-ORD-2026-01} Sec.~9 & No & 2 & 2 & Yes / Yes & Yes / Yes \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-01} Sec.~13 & Yes & 989 & 663 & No / No & No / No \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-02} Sec.~8 & Yes & 7 & 6 & Yes / Yes & Yes / Yes \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-03} Sec.~4 & No & 1 & 1 & Yes / Yes & Yes / Yes \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-04} Sec.~8 & Yes & 402 & 811 & No / No & No / No \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-05} Sec.~4 & Yes & 690 & 360 & No / No & No / No \\
+        Tier~2 & \texttt{DRAFT-ORD-2026-06} Sec.~4 & No & 1 & 1 & Yes / Yes & Yes / Yes \\
+        Tier~3 & \texttt{DAVAO-TIER3-01} Sec.~5 & Yes & 918 & 270 & No / No & No / No \\
+        Tier~3 & \texttt{DAVAO-TIER3-02} Sec.~7 & Yes & 49 & 268 & No / No & Yes / No \\
+        Tier~3 & \texttt{DAVAO-TIER3-03} Sec.~69 & Yes & 1 & 1 & Yes / Yes & Yes / Yes \\
+        Tier~3 & \texttt{DAVAO-TIER3-04} Sec.~423 & No & 2 & 3 & Yes / Yes & Yes / Yes \\
+        Tier~3 & \texttt{DAVAO-TIER3-05} Sec.~8 & No & 1 & 1 & Yes / Yes & Yes / Yes \\
+        Tier~3 & \texttt{DAVAO-TIER3-06} Sec.~5 & No & 1,988 & 1,270 & No / No & No / No \\
+        Tier~3 & \texttt{DAVAO-TIER3-07} Sec.~4 & No & 5 & 6 & Yes / Yes & Yes / Yes \\
+        Tier~3 & \texttt{DAVAO-TIER3-08} Sec.~7 & No & 4 & 31 & Yes / No & Yes / Yes \\
+        Tier~3 & \texttt{SC-PHIL-09} Sec.~1 & No & 84 & 280 & No / No & No / No \\
+        Tier~3 & \texttt{SC-PHIL-10} Sec.~1 & Yes & 21 & 74 & No / No & Yes / No \\
+        \midrule
+        \textbf{Summary} & \textbf{All 17 Queries (MRR: 0.3341 $\rightarrow$ 0.3076)} & \textbf{8 / 17} & \textbf{--} & \textbf{--} & \textbf{9/17 $\rightarrow$ 8/17} & \textbf{11/17 $\rightarrow$ 9/17} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3.0pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[Stage 2 Probabilities on Omnibus Target Provisions under Sub-Clause Splitting]{Stage~2 \texttt{DeBERTa-v3} Contradiction Probabilities on $>$512-Token Target Statutes Comparing Unsplit Parents versus Top-1 and Oracle Sub-Clauses ($N = 8$ Pairs)}
+    \label{tab:app_ext_subclause_s2}
+    \begin{tabularx}{\linewidth}{@{} >{\RaggedRight\arraybackslash}X l r r r r r @{}}
+        \toprule
+        \textbf{Query Case} & \textbf{Target Statute} & \textbf{Tokens} & \textbf{Sub-Cls.} & \textbf{Unsplit $P$} & \textbf{Top-1 Sub $P$} & \textbf{Oracle Sub $P$} \\
+        \midrule
+        \texttt{DRAFT-ORD-2026-01} Sec.~13 & RA~7160 \S458 & 3,858 & 40 & 6.89\% & 13.00\% & 50.41\% \\
+        \texttt{DRAFT-ORD-2026-02} Sec.~8 & RA~10173 \S16 & 785 & 8 & 98.53\% & 99.56\% & 99.87\% \\
+        \texttt{DRAFT-ORD-2026-04} Sec.~8 & RA~7160 \S133 & 547 & 8 & 0.41\% & 0.09\% & 0.15\% \\
+        \texttt{DRAFT-ORD-2026-05} Sec.~4 & RA~7160 \S133 & 547 & 8 & 8.92\% & 1.25\% & 3.62\% \\
+        \texttt{DAVAO-TIER3-01} (Contra) & PD~1144 \S6 & 1,330 & 17 & 8.32\% & 5.45\% & 24.98\% \\
+        \texttt{DAVAO-TIER3-02} (Entail) & RA~7160 \S458 & 3,858 & 40 & 14.86\% & 77.83\% & 98.83\% \\
+        \texttt{DAVAO-TIER3-03} (Neutral) & RA~7160 \S143 & 1,353 & 8 & 0.22\% & 0.28\% & 28.29\% \\
+        \texttt{SC-PHIL-10} (Contra) & RA~7160 \S458 & 3,858 & 40 & 4.29\% & 63.24\% & 99.89\% \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\section{Degree-Penalized Graph Reranking and Charter Filter Ablation}
+\label{sec:app_ext_v7}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{2.8pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[V7 Hub-Dampened KG and Pre-1991 Charter Ablation across Tier 2 and Tier 3]{Five-Variant Hub-Dampened KG and Pre-1991 City-Charter Ablation across Tier~2 ($N = 6$, 52 Sections) and Tier~3 Standard~8 ($N = 8$, 92 Control Operative Sections)}
+    \label{tab:app_ext_v7_summary}
+    \begin{tabularx}{\linewidth}{@{} >{\RaggedRight\arraybackslash}X r r r r r r r r @{}}
+        \toprule
+        \textbf{Variant} & \shortstack[r]{\textbf{T2}\\\textbf{TP/FP}} & \shortstack[r]{\textbf{T2}\\\textbf{Spec.}} & \shortstack[r]{\textbf{T2}\\\textbf{$F_1$}} & \shortstack[r]{\textbf{T2 UI}\\\textbf{Pairs}} & \shortstack[r]{\textbf{T3}\\\textbf{Inv.}} & \shortstack[r]{\textbf{T3 Ctrl}\\\textbf{Clear.}} & \shortstack[r]{\textbf{T3 Std8}\\\textbf{Pairs}} & \shortstack[r]{\textbf{T3}\\\textbf{Time (s)}} \\
+        \midrule
+        $V_5$: Baseline Hybrid + KG $\tau^*$ & 7 / 5 & 88.89\% & 0.7368 & 47 & 4/4 & 51.1\% (47/92) & 183 & 622.08 \\
+        $V_6$: + Unfiltered 1-Hop KG & 7 / 8 & 82.22\% & 0.6364 & 91 & 4/4 & 31.5\% (29/92) & 369 & 715.13 \\
+        $V_{7a}$: $V_5$ + Charter Filter Only & 7 / 6 & 86.67\% & 0.7000 & 48 & 4/4 & 48.9\% (45/92) & 187 & 103.67 \\
+        $V_{7b}$: $V_6$ + Hub Dampening Only & 7 / 9 & 80.00\% & 0.6087 & 79 & 4/4 & 40.2\% (37/92) & 355 & 665.71 \\
+        $V_7$: $V_6$ + Dampening + Charter & 7 / 11 & 75.56\% & 0.5600 & 83 & 4/4 & 39.1\% (36/92) & 357 & 291.34 \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3.0pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[Per-Case Tier 3 Standard 8 Pair Counts across V5 to V7 Variants]{Per-Case Tier~3 Standard~8 UI Alert Pair Counts across Baseline ($V_5$), Unfiltered KG ($V_6$), and Filter/Dampening ($V_{7a}$, $V_{7b}$, $V_7$) Variants ($N = 8$ PDFs)}
+    \label{tab:app_ext_v7_percase}
+    \begin{tabularx}{\linewidth}{@{} l >{\RaggedRight\arraybackslash}X r r r r r r @{}}
+        \toprule
+        \textbf{Case ID} & \textbf{Enactment Role} & \textbf{Op. Secs} & \textbf{$V_5$} & \textbf{$V_6$} & \textbf{$V_{7a}$} & \textbf{$V_{7b}$} & \textbf{$V_7$} \\
+        \midrule
+        \texttt{DAVAO-TIER3-01} & \textit{Mosqueda} (Invalidated) & 4 & 10 & 18 & 10 & 18 & 18 \\
+        \texttt{DAVAO-TIER3-02} & \textit{Evasco} (Valid Control) & 45 & 63 & 136 & 69 & 119 & 126 \\
+        \texttt{DAVAO-TIER3-05} & \textit{GSIS} (Valid Control) & 18 & 41 & 83 & 41 & 88 & 92 \\
+        \texttt{DAVAO-TIER3-06} & Mining Ban (Invalidated) & 6 & 6 & 8 & 6 & 9 & 9 \\
+        \texttt{DAVAO-TIER3-07} & Anti-Smoking (Valid Control) & 7 & 3 & 9 & 3 & 7 & 6 \\
+        \texttt{DAVAO-TIER3-08} & Speed Limits (Valid Control) & 22 & 32 & 67 & 32 & 59 & 58 \\
+        \texttt{SC-PHIL-09} & \textit{Magtajas} (Invalidated) & 5 & 15 & 31 & 15 & 28 & 28 \\
+        \texttt{SC-PHIL-10} & \textit{Manila v. Laguio} (Invalidated) & 4 & 13 & 17 & 11 & 27 & 20 \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\section{Per-Section Candidate Depth Sweep}
+\label{sec:app_ext_depth}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{2.8pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[Per-Section Candidate Depth Sweep across Tier 2 and Tier 3 Standard 8]{Per-Section Candidate Depth Sweep ($k \in \{8, 15, 25, 50\}$) across Tier~2 ($N = 6$, 52 Sections) and Tier~3 Standard~8 ($N = 8$, 111 Operative Sections)}
+    \label{tab:app_ext_depth_sweep}
+    \begin{tabularx}{\linewidth}{@{} l c r r r r r r r r @{}}
+        \toprule
+        \textbf{Suite} & \textbf{Depth $k$} & \textbf{Recall} & \textbf{Spec. / Clear.} & \textbf{Prec.} & \textbf{$F_1$} & \textbf{$F_2$} & \textbf{Exact} & \textbf{UI Pairs} & \textbf{Time (s)} \\
+        \midrule
+        Tier~2 ($N=6$) & $k = 8$ & 7/7 & 88.89\% & 58.33\% & 0.7368 & 0.8750 & 4/7 & 47 & 197.41 \\
+        Tier~2 ($N=6$) & $k = 15$ & 7/7 & 80.00\% & 43.75\% & 0.6087 & 0.7955 & 4/7 & 88 & 360.80 \\
+        Tier~2 ($N=6$) & $k = 25$ & 7/7 & 77.78\% & 41.18\% & 0.5833 & 0.7778 & 4/7 & 145 & 592.87 \\
+        Tier~2 ($N=6$) & $k = 50$ & 7/7 & 75.56\% & 38.89\% & 0.5600 & 0.7609 & 4/7 & 252 & 1,140.17 \\
+        \midrule
+        Tier~3 Std.~8 & $k = 8$ & 4/4 & 51.1\% (47/92) & -- & -- & -- & -- & 183 & 594.89 \\
+        Tier~3 Std.~8 & $k = 15$ & 4/4 & 38.0\% (35/92) & -- & -- & -- & -- & 345 & 1,077.46 \\
+        Tier~3 Std.~8 & $k = 25$ & 4/4 & 31.5\% (29/92) & -- & -- & -- & -- & 588 & 1,746.95 \\
+        Tier~3 Std.~8 & $k = 50$ & 4/4 & 27.2\% (25/92) & -- & -- & -- & -- & 996 & 2,899.96 \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\section{Horizontal Consistency Case Study}
+\label{sec:app_ext_horizontal}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{2.0pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[Horizontal Intra-Jurisdictional Retrieval across Five Amendatory Davao Ordinances]{Horizontal Intra-Jurisdictional Retrieval across Five 2022--2024 Amendatory Davao City Ordinances against 13,895 Local Provisions ($N = 74$ Operative Sections)}
+    \label{tab:app_ext_horizontal}
+    \begin{tabularx}{\linewidth}{@{} l l >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}p{1.45cm} r r r r r r @{}}
+        \toprule
+        \textbf{ID} & \textbf{Amend. Ord.} & \textbf{Regulatory Domain} & \textbf{Target Ord.} & \textbf{Op.} & \textbf{Hit@8} & \textbf{Hit@50} & \textbf{Rk} & \textbf{MRR} & \textbf{Con.} \\
+        \midrule
+        \texttt{H-01} & \texttt{0699-24} & UAV / Drone Regulation & \texttt{0419-20} & 8 & 3 & 5 & 1 & 0.2368 & 2 \\
+        \texttt{H-02} & \texttt{0539-24} & Maritime Council & \texttt{0362-17}, \texttt{0116-19} & 6 & 6 & 6 & 1 & 1.0000 & 2 \\
+        \texttt{H-03} & \texttt{0349-23} & City Planning Office & \texttt{0185-23} & 12 & 6 & 8 & 1 & 0.3207 & 2 \\
+        \texttt{H-04} & \texttt{0239-23} & Athletes Rewards & \texttt{0102-22} & 22 & 18 & 18 & 1 & 0.7500 & 8 \\
+        \texttt{H-05} & \texttt{0897-22} & Organic Agriculture & \texttt{0384-10} & 26 & 23 & 23 & 1 & 0.7147 & 13 \\
+        \midrule
+        \textbf{Sum} & \textbf{5 Ords.} & \textbf{Local (1,781 IDs)} & \textbf{5/5 Docs} & \textbf{74} & \textbf{56 (75.7\%)} & \textbf{60 (81.1\%)} & \textbf{1} & \textbf{0.6328} & \textbf{27} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\section{End-to-End OCR-Noise Sensitivity Audit}
+\label{sec:app_ext_ocr_noise}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{2.8pt}
+    \renewcommand{\arraystretch}{0.88}
+    \caption[End-to-End Pipeline Sensitivity to VLM OCR Noise across Historical Ordinances]{End-to-End Pipeline Sensitivity Comparing Clean Ground Truth versus Raw \texttt{Qwen2.5-VL-3B-Instruct} Transcripts ($N = 3$ Historical Ordinances, 10 Matched Operative Sections)}
+    \label{tab:app_ext_ocr_noise}
+    \begin{tabularx}{\linewidth}{@{} >{\RaggedRight\arraybackslash}X r r r r r r r r @{}}
+        \toprule
+        \textbf{Historical Ordinance} & \textbf{WER} & \textbf{CER} & \shortstack[r]{\textbf{Op. Secs}\\\textbf{(GT / Raw)}} & \shortstack[r]{\textbf{Flags}\\\textbf{(GT / Raw)}} & \shortstack[r]{\textbf{Top-8}\\\textbf{Jaccard}} & \shortstack[r]{\textbf{Top-50}\\\textbf{Jaccard}} & \shortstack[r]{\textbf{Mean}\\\textbf{$|\Delta P|$}} & \shortstack[r]{\textbf{Verdict}\\\textbf{Flips}} \\
+        \midrule
+        Ordinance No.~000044-56 (1956) & 12.46\% & 7.81\% & 4 / 4 & 10 / 10 & 0.2647 & 0.2637 & 0.0969 & 1 / 4 \\
+        Ordinance No.~000332-68 (1968) & 11.64\% & 6.22\% & 2 / 2 & 1 / 1 & 0.2987 & 0.3219 & 0.0292 & 0 / 2 \\
+        Ordinance No.~0166-81 (1981) & 20.17\% & 13.07\% & 4 / 5 & 5 / 7 & 0.3910 & 0.4139 & 0.0380 & 1 / 4 \\
+        \midrule
+        \textbf{Aggregate ($N = 10$ Secs.)} & \textbf{--} & \textbf{--} & \textbf{10 / 11} & \textbf{16 / 18} & \textbf{0.3220} & \textbf{0.3354} & \textbf{0.0584} & \textbf{2 / 10} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}

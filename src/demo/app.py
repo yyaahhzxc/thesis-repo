@@ -1945,12 +1945,22 @@ def chunk_ordinance_sections(raw_text: str, default_title: str = None) -> tuple:
         m_sec1 = re.search(r'(?:^|\n)\s*(?:SECTION|Sec\.?)\s+[0-9IVXLCDM]+', clean_text, re.IGNORECASE)
         body_text = clean_text[m_sec1.start():] if m_sec1 else clean_text
 
+    # Match actual section headers while rejecting mid-sentence cross-references
+    # (e.g., "Section 59 of Republic Act..." or "...and\nSection 31.\n")
+    _sec_hdr = (
+        r'(?:SECTION|SEC\.?)\s+([0-9IVXLCDM]+(?:-[A-Z])?)\s*(?:[\.\:\-\u2013\u2014]|(?=\s*\n))'
+        r'|(?:Section|Sec\.?)\s+([0-9IVXLCDM]+(?:-[A-Z])?)\s*[\.\:\-\u2013\u2014][ \t]+(?=\S)'
+    )
+    _sec_hdr_lookahead = (
+        r'(?:SECTION|SEC\.?)\s+[0-9IVXLCDM]+(?:-[A-Z])?\s*(?:[\.\:\-\u2013\u2014]|\s*\n)'
+        r'|(?:Section|Sec\.?)\s+[0-9IVXLCDM]+(?:-[A-Z])?\s*[\.\:\-\u2013\u2014][ \t]+\S'
+    )
     pattern = re.compile(
-        r'(?:^|\n)\s*(SECTION|Sec\.?)\s+([0-9IVXLCDM]+)[\.\:\s\-\u2013\u2014]*'
+        rf'(?:^|\n)\s*(?:{_sec_hdr})[\.\:\s\-\u2013\u2014]*'
         r'([^\n\.\-\u2013\u2014\:]*?)'
         r'(?:[\.\:\-\u2013\u2014]|\. |\n|$)\s*'
-        r'(.*?)(?=(?:\n\s*(?:SECTION|Sec\.?)\s+[0-9IVXLCDM]+[\.\:\s\-\u2013\u2014]|\n\s*(?:ENACTED|PASSED|CERTIFIED|ATTESTED|APPROVED)\b|\Z))',
-        re.DOTALL | re.IGNORECASE
+        rf'(.*?)(?=(?:\n\s*(?:{_sec_hdr_lookahead})|\n\s*(?:ENACTED|PASSED|CERTIFIED|ATTESTED|APPROVED)\b|\Z))',
+        re.DOTALL
     )
     matches = list(pattern.finditer(body_text))
 
@@ -1963,8 +1973,13 @@ def chunk_ordinance_sections(raw_text: str, default_title: str = None) -> tuple:
 
     chunks = []
     for m in matches:
-        num_raw = m.group(2).strip()
-        sec_num = int(num_raw) if num_raw.isdigit() else roman_to_int(num_raw)
+        num_raw = (m.group(1) or m.group(2)).strip()
+        if num_raw.isdigit():
+            sec_num = int(num_raw)
+        elif re.fullmatch(r'[IVXLCDM]+', num_raw, re.IGNORECASE):
+            sec_num = roman_to_int(num_raw)
+        else:
+            sec_num = num_raw.upper()
         sec_title = m.group(3).strip()
         body = m.group(4).strip()
         clean_body = ' '.join(body.split())
